@@ -1,0 +1,18 @@
+Nombre d'équipe : 16
+AlphaTauri
+Mercedes
+RedBulle
+Monster
+AUDI
+Ferrari
+AlphaRomeo
+Toronto
+Paris
+Lille
+Marseille
+Lyon
+New_York
+Boston
+Dallas
+Detroit
+

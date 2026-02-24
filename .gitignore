@@ -1,0 +1,13 @@
+# Fichiers objets
+*.o
+
+# Exécutable généré
+prog
+*.out
+
+# Archives
+*.zip
+
+# Fichiers temporaires
+*~
+*.swp

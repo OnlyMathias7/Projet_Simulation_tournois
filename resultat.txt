@@ -1,0 +1,282 @@
+Simulation Tournois Foot :
+
+Tours 1 :
+
+EquipeBot-2 1-2 EquipeBot-1
+EquipeBot-3 1-3 EquipeBot-4
+EquipeBot-6 1-2 EquipeBot-5
+EquipeBot-7 1-1 pénalty 0-4 EquipeBot-8
+EquipeBot-9 1-2 EquipeBot-10
+EquipeBot-11 1-2 EquipeBot-12
+EquipeBot-13 1-3 EquipeBot-14
+EquipeBot-15 1-2 EquipeBot-16
+EquipeBot-18 1-4 EquipeBot-17
+EquipeBot-20 1-2 EquipeBot-19
+EquipeBot-22 1-2 EquipeBot-21
+EquipeBot-23 1-1 pénalty 1-2 EquipeBot-24
+EquipeBot-25 1-1 pénalty 2-3 EquipeBot-26
+EquipeBot-28 1-2 EquipeBot-27
+EquipeBot-30 1-2 EquipeBot-29
+EquipeBot-32 1-1 pénalty 0-2 EquipeBot-31
+EquipeBot-34 1-2 EquipeBot-33
+EquipeBot-35 4-5 EquipeBot-36
+EquipeBot-38 1-1 pénalty 3-4 EquipeBot-37
+EquipeBot-40 2-3 EquipeBot-39
+EquipeBot-41 2-2 pénalty 2-4 EquipeBot-42
+EquipeBot-44 1-2 EquipeBot-43
+EquipeBot-45 2-3 EquipeBot-46
+EquipeBot-48 2-2 pénalty 1-3 EquipeBot-47
+EquipeBot-49 1-1 pénalty 0-1 EquipeBot-50
+EquipeBot-52 1-1 pénalty 3-4 EquipeBot-51
+EquipeBot-53 1-1 pénalty 0-1 EquipeBot-54
+EquipeBot-55 1-4 EquipeBot-56
+EquipeBot-58 1-1 pénalty 1-4 EquipeBot-57
+EquipeBot-60 2-2 pénalty 0-1 EquipeBot-59
+EquipeBot-62 4-5 EquipeBot-61
+EquipeBot-64 2-2 pénalty 0-1 EquipeBot-63
+EquipeBot-65 1-3 EquipeBot-66
+EquipeBot-67 1-1 pénalty 2-4 EquipeBot-68
+EquipeBot-70 3-4 EquipeBot-69
+EquipeBot-72 1-2 EquipeBot-71
+EquipeBot-73 2-3 EquipeBot-74
+EquipeBot-76 3-3 pénalty 0-1 EquipeBot-75
+EquipeBot-78 1-1 pénalty 1-3 EquipeBot-77
+EquipeBot-79 1-5 EquipeBot-80
+EquipeBot-82 2-2 pénalty 2-4 EquipeBot-81
+EquipeBot-84 1-1 pénalty 0-2 EquipeBot-83
+EquipeBot-85 1-2 EquipeBot-86
+EquipeBot-87 1-4 EquipeBot-88
+EquipeBot-89 1-2 EquipeBot-90
+EquipeBot-92 1-1 pénalty 2-4 EquipeBot-91
+EquipeBot-93 1-1 pénalty 1-3 EquipeBot-94
+EquipeBot-96 1-1 pénalty 0-1 EquipeBot-95
+EquipeBot-97 1-1 pénalty 3-4 EquipeBot-98
+EquipeBot-99 1-5 EquipeBot-100
+EquipeBot-101 1-6 EquipeBot-102
+EquipeBot-103 1-3 EquipeBot-104
+EquipeBot-105 1-1 pénalty 1-4 EquipeBot-106
+EquipeBot-107 1-5 EquipeBot-108
+EquipeBot-110 1-1 pénalty 3-4 EquipeBot-109
+EquipeBot-112 1-1 pénalty 3-4 EquipeBot-111
+EquipeBot-113 1-2 EquipeBot-114
+EquipeBot-115 1-2 EquipeBot-116
+EquipeBot-117 1-1 pénalty 0-3 EquipeBot-118
+EquipeBot-120 1-1 pénalty 1-4 EquipeBot-119
+EquipeBot-122 3-4 EquipeBot-121
+EquipeBot-124 1-2 EquipeBot-123
+EquipeBot-126 1-1 pénalty 0-4 EquipeBot-125
+EquipeBot-128 1-3 EquipeBot-127
+EquipeBot-130 1-2 EquipeBot-129
+EquipeBot-132 1-1 pénalty 0-1 EquipeBot-131
+EquipeBot-134 1-2 EquipeBot-133
+EquipeBot-136 4-4 pénalty 1-4 EquipeBot-135
+EquipeBot-138 1-4 EquipeBot-137
+EquipeBot-140 2-3 EquipeBot-139
+EquipeBot-142 1-1 pénalty 1-4 EquipeBot-141
+EquipeBot-143 1-1 pénalty 0-1 EquipeBot-144
+EquipeBot-145 1-1 pénalty 2-3 EquipeBot-146
+EquipeBot-147 1-4 EquipeBot-148
+EquipeBot-150 1-2 EquipeBot-149
+EquipeBot-152 1-1 pénalty 2-3 EquipeBot-151
+EquipeBot-154 1-2 EquipeBot-153
+EquipeBot-156 2-3 EquipeBot-155
+EquipeBot-157 1-2 EquipeBot-158
+EquipeBot-159 3-6 EquipeBot-160
+EquipeBot-161 1-2 EquipeBot-162
+EquipeBot-163 1-1 pénalty 2-4 EquipeBot-164
+EquipeBot-165 2-3 EquipeBot-166
+EquipeBot-168 1-1 pénalty 0-2 EquipeBot-167
+EquipeBot-170 2-2 pénalty 0-4 EquipeBot-169
+EquipeBot-172 1-1 pénalty 0-3 EquipeBot-171
+EquipeBot-174 1-4 EquipeBot-173
+EquipeBot-176 1-4 EquipeBot-175
+EquipeBot-178 1-1 pénalty 3-4 EquipeBot-177
+EquipeBot-179 1-1 pénalty 0-2 EquipeBot-180
+EquipeBot-182 1-2 EquipeBot-181
+EquipeBot-184 2-3 EquipeBot-183
+EquipeBot-186 1-2 EquipeBot-185
+EquipeBot-188 2-2 pénalty 2-4 EquipeBot-187
+EquipeBot-189 2-2 pénalty 1-2 EquipeBot-190
+EquipeBot-191 1-2 EquipeBot-192
+EquipeBot-194 1-3 EquipeBot-193
+EquipeBot-195 1-1 pénalty 0-4 EquipeBot-196
+EquipeBot-198 1-1 pénalty 0-4 EquipeBot-197
+EquipeBot-200 1-1 pénalty 0-4 EquipeBot-199
+EquipeBot-201 2-4 EquipeBot-202
+EquipeBot-204 1-1 pénalty 0-1 EquipeBot-203
+EquipeBot-206 1-2 EquipeBot-205
+EquipeBot-207 1-4 EquipeBot-208
+EquipeBot-210 2-4 EquipeBot-209
+EquipeBot-211 1-5 EquipeBot-212
+EquipeBot-214 2-4 EquipeBot-213
+EquipeBot-216 2-5 EquipeBot-215
+EquipeBot-217 1-5 EquipeBot-218
+EquipeBot-219 3-3 pénalty 0-1 EquipeBot-220
+EquipeBot-222 5-5 pénalty 0-1 EquipeBot-221
+EquipeBot-223 1-1 pénalty 0-2 EquipeBot-224
+EquipeBot-226 2-2 pénalty 0-4 EquipeBot-225
+EquipeBot-227 2-3 EquipeBot-228
+EquipeBot-230 2-4 EquipeBot-229
+EquipeBot-231 2-3 EquipeBot-232
+EquipeBot-234 4-5 EquipeBot-233
+EquipeBot-236 1-1 pénalty 0-4 EquipeBot-235
+EquipeBot-237 1-5 EquipeBot-238
+EquipeBot-239 1-3 EquipeBot-240
+EquipeBot-241 1-1 pénalty 2-3 EquipeBot-242
+EquipeBot-243 1-5 EquipeBot-244
+EquipeBot-245 1-2 EquipeBot-246
+EquipeBot-247 2-5 EquipeBot-248
+EquipeBot-249 5-5 pénalty 2-4 EquipeBot-250
+EquipeBot-252 1-1 pénalty 1-2 EquipeBot-251
+EquipeBot-254 1-1 pénalty 1-4 EquipeBot-253
+EquipeBot-256 1-5 EquipeBot-255
+
+Tours 2 :
+
+EquipeBot-1 1-5 EquipeBot-4
+EquipeBot-8 1-1 pénalty 2-3 EquipeBot-5
+EquipeBot-10 2-4 EquipeBot-12
+EquipeBot-14 1-2 EquipeBot-16
+EquipeBot-19 1-2 EquipeBot-17
+EquipeBot-24 1-1 pénalty 0-4 EquipeBot-21
+EquipeBot-26 1-1 pénalty 2-3 EquipeBot-27
+EquipeBot-31 4-4 pénalty 1-4 EquipeBot-29
+EquipeBot-36 1-1 pénalty 2-4 EquipeBot-33
+EquipeBot-39 1-1 pénalty 0-3 EquipeBot-37
+EquipeBot-43 1-1 pénalty 2-3 EquipeBot-42
+EquipeBot-46 2-6 EquipeBot-47
+EquipeBot-50 1-2 EquipeBot-51
+EquipeBot-56 1-3 EquipeBot-54
+EquipeBot-57 1-3 EquipeBot-59
+EquipeBot-61 1-3 EquipeBot-63
+EquipeBot-68 1-2 EquipeBot-66
+EquipeBot-69 2-4 EquipeBot-71
+EquipeBot-75 3-5 EquipeBot-74
+EquipeBot-77 2-4 EquipeBot-80
+EquipeBot-81 2-5 EquipeBot-83
+EquipeBot-86 1-1 pénalty 0-2 EquipeBot-88
+EquipeBot-90 1-2 EquipeBot-91
+EquipeBot-94 2-2 pénalty 1-2 EquipeBot-95
+EquipeBot-100 1-2 EquipeBot-98
+EquipeBot-102 1-1 pénalty 0-3 EquipeBot-104
+EquipeBot-108 1-2 EquipeBot-106
+EquipeBot-109 1-3 EquipeBot-111
+EquipeBot-116 2-2 pénalty 0-3 EquipeBot-114
+EquipeBot-119 1-1 pénalty 2-4 EquipeBot-118
+EquipeBot-121 1-1 pénalty 1-3 EquipeBot-123
+EquipeBot-127 1-4 EquipeBot-125
+EquipeBot-131 1-4 EquipeBot-129
+EquipeBot-135 1-5 EquipeBot-133
+EquipeBot-137 1-1 pénalty 3-4 EquipeBot-139
+EquipeBot-141 2-3 EquipeBot-144
+EquipeBot-146 3-6 EquipeBot-148
+EquipeBot-151 1-3 EquipeBot-149
+EquipeBot-153 1-3 EquipeBot-155
+EquipeBot-160 1-5 EquipeBot-158
+EquipeBot-162 1-1 pénalty 3-4 EquipeBot-164
+EquipeBot-166 1-3 EquipeBot-167
+EquipeBot-171 1-2 EquipeBot-169
+EquipeBot-173 2-3 EquipeBot-175
+EquipeBot-177 1-1 pénalty 3-4 EquipeBot-180
+EquipeBot-183 1-4 EquipeBot-181
+EquipeBot-187 1-2 EquipeBot-185
+EquipeBot-192 1-3 EquipeBot-190
+EquipeBot-193 1-1 pénalty 0-1 EquipeBot-196
+EquipeBot-199 2-3 EquipeBot-197
+EquipeBot-202 1-2 EquipeBot-203
+EquipeBot-205 1-2 EquipeBot-208
+EquipeBot-209 2-5 EquipeBot-212
+EquipeBot-213 2-2 pénalty 3-4 EquipeBot-215
+EquipeBot-220 3-6 EquipeBot-218
+EquipeBot-221 1-5 EquipeBot-224
+EquipeBot-228 1-1 pénalty 0-4 EquipeBot-225
+EquipeBot-229 2-3 EquipeBot-232
+EquipeBot-235 1-5 EquipeBot-233
+EquipeBot-238 2-3 EquipeBot-240
+EquipeBot-242 1-1 pénalty 1-2 EquipeBot-244
+EquipeBot-248 1-1 pénalty 0-1 EquipeBot-246
+EquipeBot-251 1-4 EquipeBot-250
+EquipeBot-253 1-1 pénalty 2-3 EquipeBot-255
+
+Tours 3 :
+
+EquipeBot-4 1-2 EquipeBot-5
+EquipeBot-16 1-2 EquipeBot-12
+EquipeBot-21 1-3 EquipeBot-17
+EquipeBot-29 2-3 EquipeBot-27
+EquipeBot-37 2-4 EquipeBot-33
+EquipeBot-42 1-2 EquipeBot-47
+EquipeBot-54 1-4 EquipeBot-51
+EquipeBot-63 1-3 EquipeBot-59
+EquipeBot-66 1-2 EquipeBot-71
+EquipeBot-80 2-4 EquipeBot-74
+EquipeBot-88 2-2 pénalty 0-2 EquipeBot-83
+EquipeBot-95 1-1 pénalty 3-4 EquipeBot-91
+EquipeBot-98 1-2 EquipeBot-104
+EquipeBot-106 1-2 EquipeBot-111
+EquipeBot-114 1-1 pénalty 0-4 EquipeBot-118
+EquipeBot-125 1-1 pénalty 0-3 EquipeBot-123
+EquipeBot-129 1-6 EquipeBot-133
+EquipeBot-139 2-2 pénalty 1-4 EquipeBot-144
+EquipeBot-148 2-2 pénalty 3-4 EquipeBot-149
+EquipeBot-155 3-3 pénalty 3-4 EquipeBot-158
+EquipeBot-167 1-1 pénalty 2-3 EquipeBot-164
+EquipeBot-175 5-5 pénalty 0-1 EquipeBot-169
+EquipeBot-180 1-3 EquipeBot-181
+EquipeBot-190 1-1 pénalty 2-3 EquipeBot-185
+EquipeBot-197 1-1 pénalty 0-3 EquipeBot-196
+EquipeBot-208 2-4 EquipeBot-203
+EquipeBot-212 2-5 EquipeBot-215
+EquipeBot-224 1-1 pénalty 1-2 EquipeBot-218
+EquipeBot-225 2-3 EquipeBot-232
+EquipeBot-233 1-2 EquipeBot-240
+EquipeBot-246 1-1 pénalty 2-4 EquipeBot-244
+EquipeBot-255 1-6 EquipeBot-250
+
+Tours 4 :
+
+EquipeBot-12 1-1 pénalty 0-3 EquipeBot-5
+EquipeBot-27 1-2 EquipeBot-17
+EquipeBot-33 1-1 pénalty 0-3 EquipeBot-47
+EquipeBot-51 1-2 EquipeBot-59
+EquipeBot-74 1-3 EquipeBot-71
+EquipeBot-83 1-1 pénalty 0-1 EquipeBot-91
+EquipeBot-104 1-1 pénalty 2-3 EquipeBot-111
+EquipeBot-118 1-2 EquipeBot-123
+EquipeBot-133 4-5 EquipeBot-144
+EquipeBot-149 1-1 pénalty 2-3 EquipeBot-158
+EquipeBot-164 2-4 EquipeBot-169
+EquipeBot-185 1-1 pénalty 0-4 EquipeBot-181
+EquipeBot-203 1-1 pénalty 0-3 EquipeBot-196
+EquipeBot-215 3-4 EquipeBot-218
+EquipeBot-240 2-5 EquipeBot-232
+EquipeBot-250 1-2 EquipeBot-244
+
+Tours 5 :
+
+EquipeBot-17 1-4 EquipeBot-5
+EquipeBot-59 1-1 pénalty 0-4 EquipeBot-47
+EquipeBot-91 1-4 EquipeBot-71
+EquipeBot-123 3-3 pénalty 2-3 EquipeBot-111
+EquipeBot-158 2-3 EquipeBot-144
+EquipeBot-181 1-2 EquipeBot-169
+EquipeBot-196 3-3 pénalty 1-3 EquipeBot-218
+EquipeBot-232 1-5 EquipeBot-244
+
+Tours 6 :
+
+EquipeBot-5 1-3 EquipeBot-47
+EquipeBot-71 1-3 EquipeBot-111
+EquipeBot-169 1-1 pénalty 0-2 EquipeBot-144
+EquipeBot-244 1-2 EquipeBot-218
+
+Tours 7 :
+
+EquipeBot-111 1-2 EquipeBot-47
+EquipeBot-218 1-5 EquipeBot-144
+
+Tours 8 :
+
+EquipeBot-144 1-1 pénalty 3-4 EquipeBot-47
+
+Le Vainqueur est EquipeBot-47 !!!!!!!!!!!!!!
